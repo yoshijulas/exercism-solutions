@@ -1,0 +1,8 @@
+{
+    "editor.tabCompletion": "on",
+    "diffEditor.codeLens": true,
+    "cmake.configureOnOpen": false,
+    "files.associations": {
+        "stdexcept": "cpp"
+    }
+}

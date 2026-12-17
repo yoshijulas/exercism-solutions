@@ -1,0 +1,8 @@
+{
+    "editor.tabCompletion": "on",
+    "diffEditor.codeLens": true,
+    "ocaml.sandbox": {
+        "kind": "opam",
+        "switch": "C:\\Users\\yoshi\\AppData\\Local\\Programs\\DiskuvOCaml\\dkml"
+    }
+}

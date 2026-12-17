@@ -1,0 +1,6 @@
+dir
+ls
+cd .
+ls
+load hello.test.u
+load hello.test.u
